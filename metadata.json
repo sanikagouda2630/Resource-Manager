@@ -1,0 +1,5 @@
+{
+  "name": "SmartCampus Resource Manager",
+  "description": "An intelligent resource management system for campuses. Allows students to book resources like classrooms and labs, and provides an admin dashboard for management and analytics.",
+  "requestFramePermissions": []
+}
